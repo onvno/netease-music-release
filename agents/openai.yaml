@@ -1,0 +1,7 @@
+interface:
+  display_name: "网易云音乐发行助手"
+  short_description: "离线检查网易云普通专辑发行资料，列出待确认字段与操作停止点"
+  default_prompt: "使用 $netease-music-release 进行普通专辑本地 dry-run，列出缺项与停止点，不执行后台操作。"
+
+policy:
+  allow_implicit_invocation: false
